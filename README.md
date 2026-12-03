@@ -129,15 +129,15 @@ La cellule `! dir diabetes_dataset` est spécifique à Windows. Sous Linux ou ma
 
 ## Équipe
 
-| Groupe 2             |
-| -------------------- |
-| Biowa Césaire Denon |
-| Delphin AHOUANDJINOU |
-| Nazirou SEKO BOUKO   |
-| Roche KPOKPO         |
-| Caleb ANANI          |
-| Sydney DOSSOU        |
+| Groupe 2                                                     |
+| ------------------------------------------------------------ |
+| [Biowa Césaire DENON](https://github.com/BiowaD)             |
+| [Delphin AHOUANDJINOU](https://github.com/Delphin97)          |
+| [Nazirou SEKO BOUKO](https://github.com/sekoboukonazirou-bit) |
+| [Roche Louange KPOKPO](https://github.com/louangekpokpo-oss)  |
+| [Josué Caleb ANANI](https://github.com/8bitsSandWitch)       |
+| [Sydney DOSSOU](https://github.com/Sydney-D0SSOU)             |
 
-Encadrant : Dr Babatoundé Moctard OLOULADE
+Encadrant : [Dr Babatoundé Moctard OLOULADE](https://github.com/BeObm)
 
 Établissement / cours : ***PIGIER BENIN, MIAD2, Projet Big Data***
