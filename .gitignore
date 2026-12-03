@@ -1,0 +1,18 @@
+# Données et modèle générés par le notebook
+diabetes_dataset/
+model/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Spark
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Système
+.DS_Store
+Thumbs.db
